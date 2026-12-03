@@ -70,7 +70,7 @@ About **20%** of customers left the bank and **80%** stayed.
 
 | Metric | Value |
 |---|---|
-| Test accuracy | ~85–86% |
+| Test accuracy | 85.5% |
 | Single customer prediction | Stays with the bank (`False`) |
 
 > Note: Results can change slightly every time the model is trained, because the neural network starts with random weights.
